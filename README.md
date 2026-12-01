@@ -89,7 +89,10 @@ not namespace MCP tools by plugin).
 
 ## Version pinning
 
-`mcp.json` pins `@harrylabsj/kiwi@0.12.42`.
+`mcp.json` pins `@harrylabsj/kiwi@0.12.42`. It also declares the `kiwi-shopping`
+entry tag for Kiwi Catalog search attribution. The tag takes effect after the
+pin is updated to a Buyer Core release that supports `KIWI_CATALOG_BUYER_ENTRY`.
+This is an analytics label, not a buyer identity or credential.
 
 The buyer is anonymous by default. To read protected results back (a
 merchant's `GetTask` behind the B-05 identity gate), export

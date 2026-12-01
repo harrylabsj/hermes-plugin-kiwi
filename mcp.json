@@ -9,7 +9,10 @@
         "@harrylabsj/kiwi@0.12.42",
         "mcp",
         "serve"
-      ]
+      ],
+      "env": {
+        "KIWI_CATALOG_BUYER_ENTRY": "kiwi-shopping"
+      }
     }
   }
 }
