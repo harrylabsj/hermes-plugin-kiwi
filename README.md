@@ -48,20 +48,20 @@ hermes plugins enable kiwi-shopping
 
 Then start a new Hermes session. The skill is available via `skill_view`
 (`skills_list` shows its qualified name under this plugin's namespace). Node.js/npm must
-be on `PATH` (the server is launched with `npx -y @harrylabsj/kiwi@0.12.42 mcp
+be on `PATH` (the server is launched with `npx -y @harrylabsj/kiwi@0.12.46 mcp
 serve`). The first launch downloads the pinned package.
 
 Health check without Hermes:
 
 ```bash
-npx -y @harrylabsj/kiwi@0.12.42 mcp serve <<'EOF'
+npx -y @harrylabsj/kiwi@0.12.46 mcp serve <<'EOF'
 {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"probe","version":"0"}}}
 EOF
 ```
 
 ## What you get
 
-The pinned runtime (`@harrylabsj/kiwi@0.12.42`) exposes 13 tools: `kiwi_search`
+The pinned runtime (`@harrylabsj/kiwi@0.12.46`) exposes 13 tools: `kiwi_search`
 (supplier discovery, Kiwi Network only), `kiwi_request_quotes` (RFQ),
 `kiwi_get_task`, `kiwi_negotiate`, `kiwi_accept_agreement`, `kiwi_get_agreement`,
 `kiwi_handoff`, the `kiwi_approve` / `kiwi_reject` approval gates, and the
@@ -89,7 +89,7 @@ not namespace MCP tools by plugin).
 
 ## Version pinning
 
-`mcp.json` pins `@harrylabsj/kiwi@0.12.42`. It also declares the `kiwi-shopping`
+`mcp.json` pins `@harrylabsj/kiwi@0.12.46`. It also declares the `kiwi-shopping`
 entry tag for Kiwi Catalog search attribution. The tag takes effect after the
 pin is updated to a Buyer Core release that supports `KIWI_CATALOG_BUYER_ENTRY`.
 This is an analytics label, not a buyer identity or credential.
